@@ -90,5 +90,5 @@
   // `pnpm run deploy` binds it only for "d1", making it first if the account has none of this name, and
   // applying apps/worker/migrations/ to it. `wrangler dev` keeps one on this machine, which
   // `pnpm --filter @ember/worker d1:migrate:local` migrates.
-  "d1_databases": [{ "binding": "DB", "database_name": "ember", "migrations_dir": "apps/worker/migrations","database_id": "86882d06-d04a-4f21-97e1-ad15c5462cce" }]
+  "d1_databases": [{ "binding": "DB", "database_name": "ember","database_id": "86882d06-d04a-4f21-97e1-ad15c5462cce", "migrations_dir": "apps/worker/migrations" }]
 }
